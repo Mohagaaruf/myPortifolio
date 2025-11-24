@@ -9,7 +9,7 @@ export default function Hero() {
       <div className="mx-auto flex max-w-6xl flex-col gap-10 px-4 pt-16 md:flex-row md:items-center">
         <div className="flex-1">
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-slate-400">
-            Frontend Developer
+            Full-Stack Developer
           </p>
           <h1 className="mt-3 text-3xl font-bold text-white md:text-5xl md:leading-tight">
             Hi, I&apos;m <span className="text-primary">muhammed</span> 👋
